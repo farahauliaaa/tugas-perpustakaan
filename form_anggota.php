@@ -1,6 +1,6 @@
-//Nama: Farah Aulia Rahman
-//NIM: 250102040
-//Kelas: TI-2B
+// NIM      : 250102040
+// NAMA     : Farah Aulia Rahman
+// KELAS    : TI-2B
 
 <?php
 session_start();
@@ -34,6 +34,7 @@ unset($_SESSION['errors']);
     }
     ?>
     <form action="proses_anggota.php" method="post">
+        <a href="data.php">Lihat Data Anggota</a><br><br>
         <label for="no_anggota">Nomor Anggota</label><br>
         <input type="text" id="no_anggota" name="no_anggota"
         maxlength="15" required><br><br>

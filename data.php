@@ -1,6 +1,6 @@
-//Nama: Farah Aulia Rahman
-//NIM: 250102040
-//Kelas: TI-2B
+// NIM      : 250102040
+// NAMA     : Farah Aulia Rahman
+// KELAS    : TI-2B
 
 <?php
 require_once "koneksi.php";
@@ -15,46 +15,38 @@ $query = mysqli_query($koneksi, $sql);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Data Anggota</title>
-
     <style>
         body {
             font-family: Arial, sans-serif;
             background-color: #ffffff;
             margin: 30px;
         }
-
         h2 {
             text-align: center;
             color: #333;
             margin-bottom: 25px;
         }
-
         table {
             width: 100%;
             border-collapse: collapse;
             font-size: 14px;
         }
-
         th {
             background-color: #269333;
             color: white;
             padding: 12px 10px;
         }
-
         td {
             padding: 12px 10px;
             text-align: center;
             border-bottom: 1px solid #ddd;
         }
-
         tr:nth-child(even) {
             background-color: #f2f6fa;
         }
-
         tr:hover {
             background-color: #e8f1fa;
         }
-
         .detail {
             background-color: #269333;
             color: white;
@@ -63,7 +55,6 @@ $query = mysqli_query($koneksi, $sql);
             border-radius: 4px;
             font-size: 12px;
         }
-
         .hapus {
             background-color: #dc3545;
             color: white;
@@ -72,21 +63,17 @@ $query = mysqli_query($koneksi, $sql);
             border-radius: 4px;
             font-size: 12px;
         }
-
         .detail:hover {
             background-color: #269333;
         }
-
         .hapus:hover {
             background-color: #b02a37;
         }
     </style>
 </head>
-
 <body>
-
-    <h2>Data Anggota</h2>
-
+    <h2>Data Anggota Perpustakaan</h2>
+    <a class="tambah" href="form_anggota.php">+ Tambah Anggota</a>
     <table>
         <tr>
             <th>No</th>
@@ -116,16 +103,14 @@ $query = mysqli_query($koneksi, $sql);
             <td><?= htmlspecialchars($data['alamat']); ?></td>
 
             <td>
-                <a class="detail"
-                   href="detail_anggota.php?no_anggota=<?= urlencode($data['no_anggota']); ?>">
-                   Detail
+                <a href="edit_anggota.php?no_anggota=<?= $data['no_anggota']; ?>">
+                    Edit
                 </a>
-
-                <a class="hapus"
-                   href="hapus_anggota.php?no_anggota=<?= urlencode($data['no_anggota']); ?>"
-                   onclick="return confirm('Yakin ingin menghapus data ini?')">
-                   Hapus
-                </a>
+                
+                <form action="hapus_anggota.php" method="POST" style="display:inline;" onsubmit="return confirm('Yakin ingin menghapus data ini?');">
+                    <input type="hidden" name="no_id" value="<?= $data['id']; ?>">
+                    <button type="submit">Hapus</button>
+                </form>
             </td>
         </tr>
 

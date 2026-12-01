@@ -1,8 +1,6 @@
-//
-Nama: Farah Aulia Rahman
-NIM: 250102040
-Kelas: TI-2B
-//
+// NIM      : 250102040
+// NAMA     : Farah Aulia Rahman
+// KELAS    : TI-2B
 
 <?php
 require_once "koneksi.php";

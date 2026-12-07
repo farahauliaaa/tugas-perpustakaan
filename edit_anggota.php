@@ -4,8 +4,9 @@
 
 <?php
 require_once "koneksi.php";
+require_once "auth.php";
 
-$no_anggota = $_GET['no_anggota'] ?? '';
+$id = $_GET['no_anggota'] ?? '';
 
 $sql = "SELECT * FROM anggota WHERE no_anggota = ?";
 $stmt = mysqli_prepare($koneksi, $sql);

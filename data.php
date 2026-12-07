@@ -37,7 +37,7 @@ $query = mysqli_query($koneksi, $sql);
         }
 
         th {
-            background-color: #1769aa;
+            background-color: #34f309;
             color: white;
             padding: 12px 10px;
         }
@@ -49,7 +49,7 @@ $query = mysqli_query($koneksi, $sql);
         }
 
         tr:nth-child(even) {
-            background-color: #f2f6fa;
+            background-color: #34f309;
         }
 
         tr:hover {
@@ -57,7 +57,7 @@ $query = mysqli_query($koneksi, $sql);
         }
 
         .edit {
-            background-color: #1769aa;
+            background-color: #34f309;
             color: white;
             padding: 6px 10px;
             text-decoration: none;
@@ -75,7 +75,7 @@ $query = mysqli_query($koneksi, $sql);
         }
 
         .edit:hover {
-            background-color: #0d4f85;
+            background-color: #34f309;
         }
 
         .hapus:hover {
